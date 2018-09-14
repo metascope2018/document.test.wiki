@@ -1,0 +1,1 @@
+You could update your findings here in the "Wiki" part under each repository. Feel free to jot down your ideas and remember to summarize them from time to time in order to make sure all members could follow you and are on the same page when we have our internal meeting next time.
